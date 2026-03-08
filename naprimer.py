@@ -10,6 +10,6 @@ while True:
             elif op == '*': print("Итог:", a * b)
             elif op == '/': print("Итог:", a / b if b != 0 else "Деление на ноль!")
         except ValueError: 
-            print("Пожалуйста, вводите только числа!")
+            print("Пожалуйста,Идите нахуй!!!!")
     else: 
         print("Неверная операция!")
