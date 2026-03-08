@@ -12,4 +12,4 @@ while True:
         except ValueError: 
             print("Пожалуйста,Идите нахуй!!!!")
     else: 
-        print("Неверная операция!")
+        print("Леха хочет покурить!")
